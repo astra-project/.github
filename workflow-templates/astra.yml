@@ -1,0 +1,19 @@
+# Verifies the ASTRA analysis of this repository, and publishes its badges:
+# https://github.com/astra-project/astra-action
+#
+# The job fails when the analysis is invalid. A run on the default branch writes the badges
+# to the branch `astra-badges`, and its summary gives the lines to add to the README.
+name: ASTRA
+
+on:
+  push:
+    branches: [$default-branch]
+  pull_request:
+
+jobs:
+  astra:
+    # Writes the badges. Without it the analysis is verified all the same, and a warning
+    # says that the badges weren't published.
+    permissions:
+      contents: write
+    uses: astra-project/astra-action/.github/workflows/astra.yml@v1

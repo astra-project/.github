@@ -1,0 +1,7 @@
+{
+  "name": "ASTRA analysis",
+  "description": "Verify the ASTRA analysis of the repository, its data and its sharing, and publish its badges.",
+  "iconName": "astra",
+  "categories": ["Continuous integration", "Code quality", "Testing"],
+  "filePatterns": ["^astra\\.yaml$"]
+}
