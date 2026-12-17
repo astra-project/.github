@@ -14,6 +14,8 @@ All participants are expected to follow our **[Code of Conduct](CODE_OF_CONDUCT.
 
 ## How Can I Contribute?
 
+For open-ended questions, design conversations, or sharing an analysis, join the `#astra` channel on the [Lightcone Research Discord](https://discord.gg/EbG6JKuyAx).
+
 ### Reporting Bugs
 
 - **Check existing issues**: Search the repository’s issues to ensure the bug hasn’t already been reported.
