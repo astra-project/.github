@@ -112,7 +112,7 @@ ASTRA is designed to be implemented and consumed in many different ways. If you 
 
 ### Real-world examples
 
-- **Trans-Neptunian object `2010 WD81`** ([GitHub](https://github.com/NolanKoblischke/dwarf-planet-archival-search)): Nolan Koblischke's AI-assisted archival dwarf-planet discovery reconstructed as an ASTRA v0.1 repository with full decision and audit trails.
+- **Trans-Neptunian object `2010 WD81`** ([Live MySTRA view](https://mystviewer.org/NolanKoblischke/dwarf-planet-archival-search) · [GitHub](https://github.com/NolanKoblischke/dwarf-planet-archival-search)): Nolan Koblischke's AI-assisted archival dwarf-planet discovery reconstructed as an ASTRA v0.1 repository with full decision and audit trails.
 - **UNIONS-3500 weak lensing B-mode validation** ([Live MySTRA paper](https://cailmdaley.github.io/unions-bmodes-mystra/)): Cail Daley's full published study and live ASTRA record.
 
 ## Get involved
